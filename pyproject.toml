@@ -3,15 +3,21 @@ build-backend = "hatchling.build"
 
 requires = [ "hatchling" ]
 
+[tool.hatchling.build]
+packages = ["src/mcp_florence2"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mcp_florence2"]
+
 [project]
-name = "mcp-florence2"
+name = "iflow-mcp_jkawamoto_mcp-florence2"
 version = "0.3.4"
 description = "An MCP server for processing images using Florence-2"
 readme = "README.md"
 authors = [
     { name = "Junpei Kawamoto", email = "kawamoto.junpei.s64@kyoto-u.jp" },
 ]
-requires-python = ">=3.12"
+requires-python = ">=3.11"
 classifiers = [
     "Development Status :: 3 - Alpha",
     "License :: OSI Approved :: MIT License",
@@ -35,7 +41,8 @@ dependencies = [
     "torch>=2.6",
     "transformers>=4.56",
 ]
-scripts.mcp-florence2 = "mcp_florence2.cli:main"
+[project.scripts]
+mcp-florence2 = "mcp_florence2.cli:main"
 
 [dependency-groups]
 dev = [

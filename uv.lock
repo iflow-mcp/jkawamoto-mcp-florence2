@@ -303,6 +303,59 @@ wheels = [
 ]
 
 [[package]]
+name = "iflow-mcp-jkawamoto-mcp-florence2"
+version = "0.3.4"
+source = { editable = "." }
+dependencies = [
+    { name = "click" },
+    { name = "dill" },
+    { name = "einops" },
+    { name = "mcp" },
+    { name = "pillow" },
+    { name = "pydantic" },
+    { name = "pypdfium2" },
+    { name = "requests" },
+    { name = "rich-click" },
+    { name = "timm" },
+    { name = "torch" },
+    { name = "transformers" },
+]
+
+[package.dev-dependencies]
+dev = [
+    { name = "bump-my-version" },
+    { name = "pre-commit" },
+    { name = "pre-commit-uv" },
+    { name = "pytest" },
+    { name = "types-requests" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "click", specifier = "<8.3" },
+    { name = "dill", specifier = ">=0.3.9" },
+    { name = "einops", specifier = ">=0.8.1" },
+    { name = "mcp", specifier = ">=1.14" },
+    { name = "pillow", specifier = ">=11.3" },
+    { name = "pydantic", specifier = ">=2.11.9" },
+    { name = "pypdfium2", specifier = ">=4.30" },
+    { name = "requests", specifier = ">=2.32.3" },
+    { name = "rich-click", specifier = ">=1.8.8" },
+    { name = "timm", specifier = ">=1.0.15" },
+    { name = "torch", specifier = ">=2.6" },
+    { name = "transformers", specifier = ">=4.56" },
+]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "bump-my-version", specifier = ">=1.1.1" },
+    { name = "pre-commit", specifier = ">=4.2" },
+    { name = "pre-commit-uv", specifier = ">=4.1.4" },
+    { name = "pytest", specifier = ">=8.3.4" },
+    { name = "types-requests", specifier = ">=2.32.0.20250328" },
+]
+
+[[package]]
 name = "iniconfig"
 version = "2.3.0"
 source = { registry = "https://pypi.org/simple" }
@@ -445,59 +498,6 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/1a/e0/fe34ce16ea2bacce489ab859abd1b47ae28b438c3ef60b9c5eee6c02592f/mcp-1.18.0.tar.gz", hash = "sha256:aa278c44b1efc0a297f53b68df865b988e52dd08182d702019edcf33a8e109f6", size = 482926, upload-time = "2025-10-16T19:19:55.125Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/1b/44/f5970e3e899803823826283a70b6003afd46f28e082544407e24575eccd3/mcp-1.18.0-py3-none-any.whl", hash = "sha256:42f10c270de18e7892fdf9da259029120b1ea23964ff688248c69db9d72b1d0a", size = 168762, upload-time = "2025-10-16T19:19:53.2Z" },
-]
-
-[[package]]
-name = "mcp-florence2"
-version = "0.3.4"
-source = { editable = "." }
-dependencies = [
-    { name = "click" },
-    { name = "dill" },
-    { name = "einops" },
-    { name = "mcp" },
-    { name = "pillow" },
-    { name = "pydantic" },
-    { name = "pypdfium2" },
-    { name = "requests" },
-    { name = "rich-click" },
-    { name = "timm" },
-    { name = "torch" },
-    { name = "transformers" },
-]
-
-[package.dev-dependencies]
-dev = [
-    { name = "bump-my-version" },
-    { name = "pre-commit" },
-    { name = "pre-commit-uv" },
-    { name = "pytest" },
-    { name = "types-requests" },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "click", specifier = "<8.3" },
-    { name = "dill", specifier = ">=0.3.9" },
-    { name = "einops", specifier = ">=0.8.1" },
-    { name = "mcp", specifier = ">=1.14" },
-    { name = "pillow", specifier = ">=11.3" },
-    { name = "pydantic", specifier = ">=2.11.9" },
-    { name = "pypdfium2", specifier = ">=4.30" },
-    { name = "requests", specifier = ">=2.32.3" },
-    { name = "rich-click", specifier = ">=1.8.8" },
-    { name = "timm", specifier = ">=1.0.15" },
-    { name = "torch", specifier = ">=2.6" },
-    { name = "transformers", specifier = ">=4.56" },
-]
-
-[package.metadata.requires-dev]
-dev = [
-    { name = "bump-my-version", specifier = ">=1.1.1" },
-    { name = "pre-commit", specifier = ">=4.2" },
-    { name = "pre-commit-uv", specifier = ">=4.1.4" },
-    { name = "pytest", specifier = ">=8.3.4" },
-    { name = "types-requests", specifier = ">=2.32.0.20250328" },
 ]
 
 [[package]]
